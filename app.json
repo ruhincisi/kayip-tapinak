@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Kayıp Tapınak",
+    "slug": "kayip-tapinak",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/branding/icon.png",
+    "splash": {
+      "image": "./assets/branding/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#07130f"
+    },
+    "android": {
+      "package": "com.kayiptapinak.runner",
+      "versionCode": 1,
+      "permissions": [],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/branding/adaptive-icon.png",
+        "backgroundColor": "#07130f"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kayiptapinak.runner"
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-asset",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c2246c1d-b048-418a-b04b-468a04dcb527"
+      }
+    }
+  }
+}

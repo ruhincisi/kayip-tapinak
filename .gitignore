@@ -1,0 +1,25 @@
+node_modules/
+.expo/
+dist/
+dist-*/
+web-build/
+.asset-downloads/
+npm-debug.log*
+.DS_Store
+
+# Native build caches and local release outputs
+android/.gradle/
+android/.cxx/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+*.jks
+*.keystore
+*.aab
+*.apk
+
+# Local environment files
+.env
+.env.*
+!.env.example
